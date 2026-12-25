@@ -1,4 +1,4 @@
-# Marcus Yusuf
+# Moe Yusuf
 
 I design verification for trading research software: known-answer tests, planted-fault (mutation) audits, a look-ahead guard, and proofs on real data by a second, independent route.
 
